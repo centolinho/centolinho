@@ -2,12 +2,12 @@
 
 # CENTOLINHO
 
-**Independent Game & Software Developer | Frontend Project Manager**
+**Independent Game & Software Developer | Fullstack Project Manager**
 
 *Building software. Leading teams. Creating worlds.*
 
 [![1717 Interactive](https://img.shields.io/badge/1717_Interactive-Founder-B5121B?style=for-the-badge&logo=github)](https://github.com/1717-Interactive)
-[![Zanop Technologies](https://img.shields.io/badge/Zanop-Frontend_PM-233B53?style=for-the-badge&logo=github)](https://github.com/Zanop-Technologies)
+[![Zanop Technologies](https://img.shields.io/badge/Zanop-Fullstack_PM-233B53?style=for-the-badge&logo=github)](https://github.com/Zanop-Technologies)
 [![Discord](https://img.shields.io/badge/Studio-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DDNxQ3RdS4)
 
 [![Followers](https://img.shields.io/github/followers/centolinho?style=flat-square)](https://github.com/centolinho?tab=followers)
@@ -18,7 +18,7 @@
 
 ## About me
 
-I'm an independent developer from Italy focused on game systems, simulation, scripting and project coordination. I founded **1717 Interactive** and contribute voluntarily to **Zanop Technologies** as Frontend Project Manager. My experience is practical and self-directed; I'm continuously improving my software engineering skills.
+I'm an independent developer from Italy focused on game systems, simulation, scripting and project coordination. I founded **1717 Interactive** and contribute voluntarily to **Zanop Technologies** as Fullstack Project Manager. My experience is practical and self-directed; I'm continuously improving my software engineering skills.
 
 ## Public work
 
